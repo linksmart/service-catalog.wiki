@@ -23,7 +23,7 @@ The following diagram shows the flow of service metadata. Services that register
 
 ## Development
 
--   [Component Diagram](https://docs.linksmart.eu/display/SC/Component+Diagram)
+-   [Component Diagram](https://github.com/linksmart/service-catalog/wiki/Component-Diagram)
 -   [Service Catalog Go SDK](https://docs.linksmart.eu/display/SC/Service+Catalog+Go+SDK)
 -   [Service Catalog Java SDK](https://docs.linksmart.eu/display/SC/Service+Catalog+Java+SDK)
 -   [Program Profiling](https://docs.linksmart.eu/display/SC/Program+Profiling)
