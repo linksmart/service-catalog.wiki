@@ -1,0 +1,1 @@
+![Service Catalog Component Diagram](https://github.com/linksmart/service-catalog/wiki/figures/component-diagram.jpg)
