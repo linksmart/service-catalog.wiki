@@ -6,7 +6,7 @@ All configuration fields (except for arrays of objects) can be overridden using 
 -   `SC_STORAGE_TYPE=leveldb`
 -   `SC_MQTT_CLIENT_BROKERURI=tcp://iot.linksmart.eu:1883`
 -   `SC_MQTT_CLIENT_REGTOPICS="a/b,a/c"`
--   `SC_MQTT_ADDITIONALCLIENTS`  not possible
+-   ❌ `SC_MQTT_ADDITIONALCLIENTS`  setting array of objects is not supported with environment variables
 
 ## Configuration File
 
