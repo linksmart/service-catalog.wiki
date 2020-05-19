@@ -34,6 +34,9 @@ Doc object consists of:
 -   url: URL to the external document
 -   type: the MIME type of the document (e.g. plain/text for wikis, application/openapi+json;version=2.0 for OpenAPI specs v2.0)
 
+## HTTP API
+Visit the [Swagger UI for the OpenAPI Specifications](https://linksmart.github.io/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/service-catalog/master/apidoc/swagger.json)
+
 ## MQTT API
 
 Service catalog also supports MQTT for service registration and de-registration.
