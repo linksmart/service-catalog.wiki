@@ -13,9 +13,9 @@ The following diagram shows the flow of service metadata. Services that register
 
 ## Getting Started
 
--   [Deployment](https://docs.linksmart.eu/display/SC/Deployment)
--   [Configuration](https://docs.linksmart.eu/display/SC/Configuration)
--   [API Documentation](https://docs.linksmart.eu/display/SC/Service+Catalog+API)
+-   [Deployment](https://github.com/linksmart/service-catalog/wiki/Deployment)
+-   [Configuration](https://github.com/linksmart/service-catalog/wiki/Configuration)
+-   [API Documentation](https://github.com/linksmart/service-catalog/wiki/API Documentation)
 
 ## Related Tools
 
