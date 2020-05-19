@@ -9,7 +9,7 @@ Service Catalog exposes a RESTful API for:
 
 The following diagram shows the flow of service metadata. Services that register themselves (Service1,4,6) can be discovered by other components within or beyond the local network.
 
-
+![Service Catalog Teaser](https://github.com/linksmart/service-catalog/wiki/figures/teaser.jpg)
 
 ## Getting Started
 
