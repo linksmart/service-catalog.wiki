@@ -1,0 +1,29 @@
+Service Catalog is the entry point for web services. Its functionality mainly covers the discovery of available services, like brokers, gateways, and other services.
+
+Service Catalog exposes a RESTful API for:
+
+1.  Registering and updating Services – for services registering themselves to be available for service discovery (Supported via MQTT too)
+2.  Browsing the Service Catalog entries – for applications and other clients discovering registered services
+3.  Retrieving information about specific Services
+4.  Filtering Services – for clients searching for services by known capabilities
+
+The following diagram shows the flow of service metadata. Services that register themselves (Service1,4,6) can be discovered by other components within or beyond the local network.
+
+
+
+## Getting Started
+
+-   [Deployment](https://docs.linksmart.eu/display/SC/Deployment)
+-   [Configuration](https://docs.linksmart.eu/display/SC/Configuration)
+-   [API Documentation](https://docs.linksmart.eu/display/SC/Service+Catalog+API)
+
+## Related Tools
+
+-   [Service Registrator](https://docs.linksmart.eu/display/SC/Service+Registrator)
+
+## Development
+
+-   [Component Diagram](https://docs.linksmart.eu/display/SC/Component+Diagram)
+-   [Service Catalog Go SDK](https://docs.linksmart.eu/display/SC/Service+Catalog+Go+SDK)
+-   [Service Catalog Java SDK](https://docs.linksmart.eu/display/SC/Service+Catalog+Java+SDK)
+-   [Program Profiling](https://docs.linksmart.eu/display/SC/Program+Profiling)
