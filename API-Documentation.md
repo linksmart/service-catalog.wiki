@@ -53,14 +53,13 @@ Service Catalog announces the service registration status via MQTT using retain 
 
 The message topics follow following patterns:
 
-`<topicPrefix >/< [RFC6339](https://tools.ietf.org/html/rfc6335#section-5) service name>/<service_id>/alive` : (Retained message) The body contains service description of alive service
+`<topic_prefix>/<service_name>/<service_id>/alive` : (Retained message) The body contains service description of alive service
 
-`<topicPrefix >/< [RFC6339](https://tools.ietf.org/html/rfc6335#section-5) service name>/<service_id>/dead` : (Not retained message) The body contains service description of the 'dead' service
-
+`<topic_prefix>/<service_name>/<service_id>/dead` : (Not retained message) The body contains service description of the 'dead' service
 
 The retained messages are removed whenever service de-registers.
 
-topicPrefix is configured as part of server configuration.
+The topic prefix is configured as part of server configuration.
 
 ## Versioning
 
