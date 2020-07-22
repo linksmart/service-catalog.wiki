@@ -13,9 +13,9 @@ The following diagram shows the flow of service metadata. Services that register
 
 ## Getting Started
 
--   [Deployment](https://github.com/linksmart/service-catalog/wiki/Deployment)
--   [Configuration](https://github.com/linksmart/service-catalog/wiki/Configuration)
--   [API Documentation](https://github.com/linksmart/service-catalog/wiki/API-Documentation)
+-   [Deployment](Deployment)
+-   [Configuration](Configuration)
+-   [API Documentation](API-Documentation)
 
 ## Related Tools
 
@@ -23,7 +23,7 @@ The following diagram shows the flow of service metadata. Services that register
 
 ## Development
 
--   [Component Diagram](https://github.com/linksmart/service-catalog/wiki/Component-Diagram)
--   [Service Catalog Go SDK](https://github.com/linksmart/service-catalog/wiki/SDK-in-Go)
--   [Service Catalog Java SDK](https://github.com/linksmart/service-catalog/wiki/SDK-in-Java)
--   [Program Profiling](https://github.com/linksmart/service-catalog/wiki/Program-Profiling)
+-   [Component Diagram](Component-Diagram)
+-   [Service Catalog Go SDK](SDK-in-Go)
+-   [Service Catalog Java SDK](SDK-in-Java)
+-   [Program Profiling](Program-Profiling)
