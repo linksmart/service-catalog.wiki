@@ -9,7 +9,7 @@ The index of the REST API should now be accessible at: [http://localhost:8082](h
 
 ### Custom configuration
 
-For a [configuration](https://github.com/linksmart/service-catalog/wiki/Configuration) file located at `/path/on/host/service-catalog.json`
+For a [configuration](Configuration) file located at `/path/on/host/service-catalog.json`
 
 ```
 docker run -p 8082:8082 -v  /path/on/host:/conf linksmart/sc -conf /conf/service-catalog.json
