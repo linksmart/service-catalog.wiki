@@ -17,22 +17,34 @@ Catalog object consists of:
 Service object consists of:
 
 -   id: unique id of service
--   name:  [RFC6339](https://tools.ietf.org/html/rfc6335#section-5)  service name (e.g. _bms._tcp)
--   description: friendly name or description of a service
+-   type: the functional type of the service, preferably in the form `<platform>.<service-type>`. E.g., "composition.marketplace-service"
+-   title: human-readable name of the service
+-   description: human-readable description of the service
 -   meta: a hash-map for optional meta-information
--   apis: a map of API names and URLs
--   docs: an array of Doc objects describing service documentations
--   ttl: time after which the service should be removed from the catalog, unless if it is updated within the timeframe.
--   created:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt)  time of service creation
--   updated:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt) time in which the service was lastly updated
--   expires:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt) time in which the service expires and is removed from the catalog (only if TTL is set)
+-   apis: an array of API objects specifying the service’s APIs
+-   doc: URL to service documentation
+-   ttl: time after which the service should be removed from the catalog, unless it is updated within the timeframe.
+-   createdAt:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt)  time of service creation
+-   updatedAt:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt) time in which the service was lastly updated
+-   expiresAt:  [RFC3339](https://www.ietf.org/rfc/rfc3339.txt) time in which the service expires and is removed from the catalog (only if TTL is set)
 
-Doc object consists of:
+API object consists of:
 
--   description: description of the external document
--   apis: an array listing APIs documented in this documentation
--   url: URL to the external document
--   type: the MIME type of the document (e.g. plain/text for wikis, application/openapi+json;version=2.0 for OpenAPI specs v2.0)
+-   id: unique id of the API
+-   title: human-readable name of the API
+-   description: human-readable description of the API
+-   protocol: the communication protocol used by the API (E.g., HTTP, MQTT, etc.)
+-   url: URL to the server/target host (E.g., https://services.example.com,  tcp://broker.example.com:1883, etc.) as defined by 'Server Object' in OpenAPI/AsyncAPI specifications
+-   spec: the specification of the API as per the Open API Specification (Swagger) standard for synchronous (Request-Response) services or the AsyncAPI Specification standard for asynchronous (PubSub) services
+-   meta: a hash-map for optional meta-information
+
+Spec object consists of:
+
+-   mediaType: The media type for the spec URL below
+	1.	For OpenAPI/Swagger Spec: `application/vnd.oai.openapi;version=3.0` (YAML variant) or `application/vnd.oai.openapi+json;version=3.0` (JSON only variant)
+	2.	For AsyncAPI Spec: `application/vnd.aai.asyncapi;version=2.0.0` or  `application/vnd.aai.asyncapi+yaml;version=2.0.0` (YAML variant) or `application/vnd.aai.asyncapi+json;version=2.0.0` (JSON only variant)
+-   url: URL to external spec document
+-   schema: the JSON object for the spec can be added here in case if the external document is not available. In case both are present, the spec in the URL takes precedence
 
 ## HTTP API
 Visit the [Swagger UI for the OpenAPI Specifications](https://linksmart.github.io/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/service-catalog/master/apidoc/swagger.json)
