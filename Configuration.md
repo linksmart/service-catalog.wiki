@@ -26,6 +26,7 @@ All configuration fields (except for arrays of objects) can be overridden using 
   }, 
   "mqtt":{
     "client": {
+        "disabled": "bool",
         "brokerID": "string",
         "brokerURI":"string",
         "regTopics": ["string"],
@@ -62,6 +63,7 @@ where
     -   **`bindPort`** is the bind port
 -   **`mqtt`** is the configuration of MQTT API
     -   **`client`** is the configuration for the main MQTT client
+        -   **`disabled`** is a boolean flag disabling/enabling the mqtt client
         -   **`brokerID`** is the service ID of the broker (Optional)
         -   **`brokerURI`** is the URL of the broker
         -   **`regTopics`** is an array of topics that the client should subscribe to for addition/update of services
